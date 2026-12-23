@@ -15,7 +15,7 @@ x-hardening: &hardening
 
 services:
   caddy:
-    image: caddy:2.11.7-alpine
+    image: caddy:2.11.9-alpine
     <<: *hardening
     mem_limit: 256m
     restart: unless-stopped
@@ -78,7 +78,7 @@ services:
       start_period: 20s
 
   redis:
-    image: redis:8.10.2-alpine
+    image: redis:8.12.0-alpine
     <<: *hardening
     mem_limit: 256m
     restart: unless-stopped

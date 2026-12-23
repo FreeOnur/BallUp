@@ -15,7 +15,7 @@ x-hardening: &hardening
 
 services:
   prometheus:
-    image: prom/prometheus:v3.15.1
+    image: prom/prometheus:v3.16.0
     <<: *hardening
     mem_limit: 512m
     restart: unless-stopped
@@ -29,7 +29,7 @@ services:
 
   # Host-Metriken (Platte, RAM, CPU) für die Grafana-Alarme. Kein Port nach außen, nur Prometheus fragt ab.
   node-exporter:
-    image: prom/node-exporter:v1.12.1
+    image: prom/node-exporter:v1.13.1
     <<: *hardening
     mem_limit: 64m
     restart: unless-stopped
@@ -52,7 +52,7 @@ services:
       - tempo_data:/var/tempo
 
   grafana:
-    image: grafana/grafana:13.3.0
+    image: grafana/grafana:13.3.2
     <<: *hardening
     mem_limit: 512m
     restart: unless-stopped
@@ -77,7 +77,7 @@ services:
       - tempo
 
   uptime-kuma:
-    image: louislam/uptime-kuma:2.5.9
+    image: louislam/uptime-kuma:2.5.12
     <<: *hardening
     mem_limit: 384m
     restart: unless-stopped

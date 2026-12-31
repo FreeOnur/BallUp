@@ -15,6 +15,7 @@ Zuerst [`status.md`](status.md). Dort steht, was gebaut ist und was nicht.
 - [Datenbank-Regeln](guides/database-rules.md)
 - [Security-Regeln](security/rules.md) – gelten immer, nicht nur vor dem Release
 - [Architecture Decision Records](adr/)
+- [System design & threat model](system-design/README.md) – threat model, security requirements, decisions SD-001–SD-009
 
 ## Checklisten
 

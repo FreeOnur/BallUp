@@ -12,6 +12,12 @@ Vorlage:
 **Als Nächstes:** <1–3 Punkte>
 ```
 
+## 31.12.2026 – System design, threat model
+**Gemacht:** threat model (STRIDE, attack tree, LINDDUN), 83 security requirements, decisions SD-001–SD-009 in `docs/system-design/`
+**Stand:** Phases 4+5 done, final check passed. Notion Security updated.
+**Offen / wartet auf Onur:** business model · pytm yes/no · age check before launch · legal review
+**Als Nächstes:** refine backend/mobile security per module (sprint 1) · `docs/security/rules.md` admin line when admin module comes (SD-007)
+
 ## 13.11.2026 – Plan, workflow, English
 **Gemacht:** master checklist, roadmap (9 sprints Phase 1), workflow, testing strategy, ADR 0022 `web/`, issue templates, labels → English, `sprint:1`/`sprint:2` set, issue titles translated, Notion updated
 **Stand:** Sprint 1 starts 16.11. Everything new in English.
